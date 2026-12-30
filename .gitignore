@@ -1,0 +1,5 @@
+/dist/
+*.test
+
+# stand-run writes its logs here unless -o says otherwise
+stand-run.out/
